@@ -7,7 +7,6 @@ Converter
 Converts the data using synchronous and asynchronous functions.
 
 #### Params
-
 - **Object** `data`: The data object.
 - **Object** `opts`: The options object:
  - `autostart` (Boolean): If `true`, the functions will be executed,
@@ -30,7 +29,6 @@ Ordered (wait):         | <1: [...]> <2: [.]> <3:[.....]>                <5: [..
 ```
 
 #### Params
-
 - **Function|FunctionDataConverter** `fn`: The function to add. Note you can add an existing converter instance as well.
 - **ConverterType** `type`: One of the following:
    - `Converter.PARALLEL`: Used to append on the parallel timeline.
@@ -44,7 +42,6 @@ Ordered (wait):         | <1: [...]> <2: [.]> <3:[.....]>                <5: [..
 Starts the function execution.
 
 #### Params
-
 - **Object** `data`: The data object.
 - **Function** `fn`: The callback function.
 
